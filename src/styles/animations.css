@@ -1,0 +1,53 @@
+@keyframes highlightResults {
+  0% {
+    background-color: transparent;
+  }
+  50% {
+    background-color: rgba(147, 51, 234, 0.08);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+.highlight-results {
+  animation: highlightResults 1.5s ease-in-out;
+  border-radius: var(--border-radius);
+  box-shadow: 0 0 0 2px rgba(255, 123, 37, 0.1);
+}
+
+.highlight-results h2 {
+  animation: highlightTitle 1.5s ease-in-out;
+}
+
+@keyframes highlightTitle {
+  0% {
+    color: var(--primary-blue);
+    transform: scale(1);
+  }
+  50% {
+    color: var(--primary-orange);
+    transform: scale(1.05);
+  }
+  100% {
+    color: var(--primary-blue);
+    transform: scale(1);
+  }
+}
+
+.results-section {
+  scroll-margin-top: 20px;
+}
+
+.input-section, .results-section {
+  background: linear-gradient(135deg, #f9faff 0%, #eef2ff 25%, #f5f1ff 50%, #fff5f0 75%, #fffaf5 100%);
+  background-size: 400% 400%;
+  background-attachment: fixed;
+  animation: gradientShift 90s ease infinite;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: var(--box-shadow);
+}
+.input-section:hover, .results-section:hover {
+  box-shadow: 0 10px 25px rgba(30, 64, 175, 0.15);
+}
